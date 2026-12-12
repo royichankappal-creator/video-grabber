@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Grabber Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">▶ VIDEO GRABBER <span>PRO</span></div>
+  <div class="status">● ONLINE</div>
+</header>
+
+<nav>
+  <button id="back">❮</button>
+  <button id="forward">❯</button>
+  <button id="refresh">⟳</button>
+  <input id="address" type="url"
+    placeholder="http://placeholder.com">
+  <button id="go">GO</button>
+</nav>
+
+<main>
+  <section class="browser">
+    <div class="section-title">
+      <h3>Built-in Browser</h3>
+      <span id="browserStatus">Ready</span>
+    </div>
+
+    <iframe id="browserFrame"
+      title="Website browser"
+      referrerpolicy="no-referrer">
+    </iframe>
+
+    <p class="hint">
+      Some websites block embedded browsing.
+      Use Open Externally if the page does not load.
+    </p>
+
+    <button id="external" class="secondary">
+      OPEN EXTERNALLY
+    </button>
+  </section>
+
+  <section class="scanner">
+    <h3>Website Scanner</h3>
+
+    <button id="scan" class="primary">
+      🔍 SCAN CURRENT WEBSITE
+    </button>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <p id="scanStatus">Waiting for scan...</p>
+
+    <details>
+      <summary>Advanced: Paste HTML source</summary>
+      <textarea id="htmlSource"
+        placeholder="Paste website HTML here..."></textarea>
+      <button id="scanSource">SCAN HTML SOURCE</button>
+    </details>
+  </section>
+
+  <section class="results">
+    <div class="heading">
+      <h3>Detected Video Links</h3>
+      <span id="count">0 LINKS</span>
+    </div>
+
+    <div class="filters">
+      <select id="filter">
+        <option value="all">All formats</option>
+        <option value="mp4">MP4</option>
+        <option value="webm">WEBM</option>
+        <option value="m3u8">M3U8</option>
+        <option value="mpd">MPD</option>
+      </select>
+      <input id="search" placeholder="Search links...">
+    </div>
+
+    <div id="resultsList">
+      <p class="empty">No links detected.</p>
+    </div>
+
+    <div class="buttons">
+      <button id="copyAll">COPY ALL</button>
+      <button id="export">EXPORT TXT</button>
+      <button id="clear" class="danger">CLEAR</button>
+    </div>
+  </section>
+
+  <section class="history">
+    <h3>Browsing History</h3>
+    <div id="historyList">No history yet.</div>
+  </section>
+</main>
+
+<footer>VIDEO GRABBER PRO • HTML CSS JAVASCRIPT</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
